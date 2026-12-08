@@ -1,5 +1,7 @@
 # handoff-manifest-check
 
+> **Live browser demo & full guide (zero upload):** [https://skill.knowhy.net/skills/delivery-receipt-desk/](https://skill.knowhy.net/skills/delivery-receipt-desk/) · [All 12 Offline Skills](https://skill.knowhy.net/)
+
 Make and recheck a SHA-256 inventory for one directory. Requires Python 3.9+ and runs locally with the standard library.
 
 ```sh
